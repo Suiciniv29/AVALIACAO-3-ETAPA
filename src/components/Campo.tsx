@@ -8,7 +8,7 @@ interface CampoProps {
   multilinha?: boolean;
 }
 
-// Campo de texto com rótulo e mensagem de erro.
+// Camp mensagem de erro.
 export default function Campo({ rotulo, valor, onChange, erro, multilinha }: CampoProps) {
   return (
     <>
