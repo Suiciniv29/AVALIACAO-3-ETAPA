@@ -6,7 +6,7 @@ interface BotaoProps {
   cor?: string;
 }
 
-// Botão padrão do app. A cor é opcional (azul por padrão).
+
 export default function Botao({ titulo, onPress, cor = '#2563eb' }: BotaoProps) {
   return (
     <TouchableOpacity style={[estilos.botao, { backgroundColor: cor }]} onPress={onPress}>
