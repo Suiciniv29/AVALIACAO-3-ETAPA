@@ -2,6 +2,12 @@
 
 Aplicativo móvel feito com **React Native, TypeScript e Expo** para registrar ocorrências do dia a dia (problemas, defeitos, incidentes). Para cada ocorrência são guardados título, local, descrição, gravidade, status e uma foto opcional.
 
+## Vídeo de demonstração
+
+[▶️ Assistir ao vídeo do app funcionando](video-app.mp4) (4 min 42 s)
+
+O vídeo mostra a navegação entre telas, o cadastro, a listagem, a alteração e a exclusão de registros, a persistência dos dados e o recurso nativo (câmera e galeria).
+
 ## Funcionalidades implementadas
 
 - **Cadastro** de ocorrências com os campos título, local, descrição, gravidade e foto.
